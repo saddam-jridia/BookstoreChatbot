@@ -4,7 +4,7 @@
 BookstoreChatbot is an AI-powered chatbot designed for a bookstore. It helps customers find books, receive recommendations, and answer common questions.
 
 ## Team Members
-- Votre nom
+- Saddam Jridia 
 
 ## Initial Goals
 - Develop a chatbot that answers customer questions.
